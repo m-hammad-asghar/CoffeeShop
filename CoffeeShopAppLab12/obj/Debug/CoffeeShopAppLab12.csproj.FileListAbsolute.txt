@@ -1,0 +1,8 @@
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\bin\Debug\CoffeeShopAppLab12.exe.config
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\bin\Debug\CoffeeShopAppLab12.exe
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\bin\Debug\CoffeeShopAppLab12.pdb
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\obj\Debug\CoffeeShopAppLab12.csproj.AssemblyReference.cache
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\obj\Debug\CoffeeShopAppLab12.csproj.CoreCompileInputs.cache
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\obj\Debug\CoffeeShopAppLab12.exe
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\obj\Debug\CoffeeShopAppLab12.pdb
+C:\Users\hammad\source\repos\CoffeeShopAppLab12\CoffeeShopAppLab12\obj\Debug\CoffeeShopAppLab12.exe.config
